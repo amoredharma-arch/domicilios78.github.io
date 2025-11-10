@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>tamaleria P y F — Venta al por mayor y al detal</title>
+  <meta name="description" content="Tamaleria P y F: tamales tradicionales al por mayor y al detal. Domicilios, pedidos corporativos y eventos."/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect rx='28' width='128' height='128' fill='%2322c55e'/%3E%3Cpath d='M30 80c0-22 20-40 46-40 8 0 12 3 12 7 0 16-26 29-28 48-10 0-30-5-30-15z' fill='%230b0f14'/%3E%3C/svg%3E"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">P&F</span>
+        <span>tamaleria P y F</span>
+      </a>
+      <nav class="navlinks">
+        <a href="portada.html">Portada</a>
+        <a href="domicilios.html">Domicilios</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#pedido" class="btn btn-primary">Hacer pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>tamaleria P y F</h1>
+      <p>Tradición que alimenta. Tamales artesanales con ingredientes frescos y envueltos en hoja, listos para tus <strong>eventos, negocios</strong> o para disfrutar en casa.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#catalogo">Ver catálogo</a>
+        <a class="btn btn-outline" href="domicilios.html">Pedir a domicilio</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section container" id="diferenciales">
+      <h2>Hechos para vender (y disfrutar)</h2>
+      <div class="features">
+        <div class="feature">
+          <div class="badge">Mayoristas</div>
+          Precios escalonados para negocios, hoteles, cafeterías y revendedores. Facturamos y despachamos a todo el país.
+        </div>
+        <div class="feature">
+          <div class="badge">Detal</div>
+          Pídelo calientico para hoy o congelado para la semana. Porciones individuales o combos familiares.
+        </div>
+        <div class="feature">
+          <div class="badge">Calidad</div>
+          Cocción lenta, masa suave y rellenos generosos: pollo, cerdo, huevo y tocino.
+        </div>
+        <div class="feature">
+          <div class="badge">Logística</div>
+          Cadena de frío, empaques al vacío y entregas programadas. Ideal para catering y eventos.
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi"><strong>+10.000</strong>Tamales al mes</div>
+        <div class="kpi"><strong>24-48h</strong>Tiempo de despacho</div>
+        <div class="kpi"><strong>5⭐</strong>Clientes felices</div>
+        <div class="kpi"><strong>3</strong>Sabores disponibles</div>
+      </div>
+    </section>
+
+    <section class="section container" id="catalogo">
+      <h2>Catálogo — Mayor y detal</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1637633551609-cc047b5fe098?q=80&w=1200&auto=format&fit=crop" alt="Tamales tradicionales"/>
+          <div class="card-body">
+            <div class="badge">Tradicional</div>
+            <h3>Tamal corriente</h3>
+            <p>Porción de 450–500 g. Masa de arroz, pollo, tocino , zanahoria y guiso casero.</p>
+            <p><strong>Detal:</strong> $6.000 — <strong>Mayor (24+):</strong> $5.000</p>
+            <a class="btn btn-outline" href="#pedido">Agregar al pedido</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1609986105867-55cc37cd5171?q=80&w=1200&auto=format&fit=crop" alt="Tamal mixto"/>
+          <div class="card-body">
+            <div class="badge">Top ventas</div>
+            <h3>Tamal especial</h3>
+        <p>Pollo y un 1/4 de huevo, tocino, masa de arroz, extra relleno. Ideal para eventos y negocios por su excelente rotación.</p>
+            <p><strong>Detal:</strong> $7.000 — <strong>Mayor (24+):</strong> $6.000</p>
+            <a class="btn btn-outline" href="#pedido">Agregar al pedido</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1625512952611-5e31265efb55?q=80&w=1200&auto=format&fit=crop" alt="Tamal vegetariano"/>
+          <div class="card-body">
+            <div class="badge">Veggie</div>
+            <h3>Tamal super especial</h3>
+            <p>cerdo, pollo, 1/2 huevo, masa de arroz, extra relleno. Sabor completo.</p>
+            <p><strong>Detal:</strong> $9.000 — <strong>Mayor (24+):</strong> $7.000</p>
+            <a class="btn btn-outline" href="#pedido">Agregar al pedido</a>
+          </div>
+        </article>
+      </div>
+      <p class="note">*Precios de ejemplo. Ajusta a tu lista real.</p>
+    </section>
+
+    <section class="section container" id="pedido">
+      <h2>Hacer pedido</h2>
+      <form id="orderForm">
+        <div class="form-grid">
+          <div>
+            <label>Nombre</label>
+            <input class="input" name="nombre" placeholder="Tu nombre" required/>
+          </div>
+          <div>
+            <label>Contacto (WhatsApp)</label>
+            <input class="input" name="whatsapp" placeholder="+57 3XX XXX XXXX" required/>
+          </div>
+          <div>
+            <label>Producto</label>
+            <select name="producto" required>
+              <option value="Pollo">Tamal coriente</option>
+              <option value="Mixto">Tamal especial</option>
+              <option value="Vegetariano">Tamal super especial</option>
+            </select>
+          </div>
+          <div>
+            <label>Cantidad</label>
+            <input class="input" type="number" min="1" name="cantidad" value="12" required/>
+          </div>
+          <div>
+            <label>Modalidad</label>
+            <select name="modalidad" required>
+              <option value="Detal">Detal</option>
+              <option value="Mayorista">Mayorista</option>
+            </select>
+          </div>
+          <div>
+            <label>Entrega</label>
+            <select name="entrega" required>
+              <option value="Domicilio">Domicilio</option>
+              <option value="Recoger">Recoger en punto</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top:1rem; display:flex; gap:.8rem; flex-wrap: wrap;">
+          <button class="btn btn-primary" type="submit">Enviar pedido por WhatsApp</button>
+          <a class="btn btn-outline" href="domicilios.html">Ver zonas y tarifas</a>
+        </div>
+      </form>
+    </section>
+
+    <section class="section container" id="mayorista">
+      <h2>Precios mayoristas (referencia)</h2>
+      <table class="table">
+        <thead>
+          <tr><th>Presentación</th><th>Cant. mínima</th><th>Precio unidad</th><th>Observaciones</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Tamal corriente</td><td>24</td><td>$5.000</td><td>Empaque al vacío disponible</td></tr>
+          <tr><td>Tamal especial</td><td>24</td><td>$6.000</td><td>Lote alta rotación</td></tr>
+          <tr><td>Tamal super especial</td><td>24</td><td>$7.000</td><td>Apto para horno o vapor</td></tr>
+        </tbody>
+      </table>
+      <p class="note">¿Eres empresa? Solicita lista corporativa y facturación electrónica.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:grid; gap:1rem; grid-template-columns: repeat(3, minmax(0,1fr));">
+      <div>
+        <strong>tamaleria P y F</strong>
+        <p class="note">Sabor artesanal desde 2010. Bogotá y envíos a nivel nacional.</p>
+      </div>
+      <div>
+        <strong>Contacto</strong>
+        <p class="note">Tel: <a href="tel:+573008284577">+57 300 828 4577</a><br/>
+        WhatsApp: <a href="https://wa.me/573008284577" target="_blank" rel="noreferrer">+57 300 828 4577</a><br/>
+        Email: sebastianpadilla1221@gmail.com</p>
+      </div>
+      <div>
+        <strong>Enlaces</strong>
+        <p class="note"><a href="portada.html">Portada</a> · <a href="domicilios.html">Domicilios</a> · <a href="#catalogo">Catálogo</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('orderForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const nombre = data.get('nombre');
+      const whatsapp = (data.get('whatsapp') || '').replace(/\\D/g,'');
+      const producto = data.get('producto');
+      const cantidad = data.get('cantidad');
+      const modalidad = data.get('modalidad');
+      const entrega = data.get('entrega');
+      const msg = encodeURIComponent(
+        Hola, soy ${nombre}. Quiero pedir ${cantidad} tamales (${producto}) — modalidad ${modalidad}. Entrega: ${entrega}.
+      );
+      const phone = whatsapp || '573008284577';
+      window.open(https://wa.me/${phone}?text=${msg}, '_blank');
+    });
+  </script>
+</body>
+</html>

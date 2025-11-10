@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Portada — tamaleria P y F</title>
+  <meta name="description" content="Portafolio y presentación corporativa de tamaleria P y F."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    .cover{
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      min-height: 50vh;
+      display: grid; place-items: center;
+      text-align: center;
+      margin-top: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+    .cover::before{
+      content:"";
+      position:absolute; inset:0;
+      background-image: linear-gradient(to bottom, rgba(15,18,22,0.35), rgba(15,18,22,0.85)),
+        url('https://images.unsplash.com/photo-1544011631-94fd1d0b1ee7?q=80&w=1920&auto=format&fit=crop');
+      background-size: cover; background-position: center;
+      transform: scale(1.02);
+    }
+    .cover h1{ position:relative; color:var(--text-strong); margin:0; }
+    .pill{
+      position:relative;
+      display:inline-block;
+      padding:.5rem .9rem;
+      border-radius:999px;
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.12);
+      margin-top:.6rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo">P&F</span>
+        <span>tamaleria P y F</span>
+      </a>
+      <nav class="navlinks">
+        <a href="domicilios.html">Domicilios</a>
+        <a href="index.html#catalogo">Catálogo</a>
+        <a class="btn btn-primary" href="index.html#pedido">Hacer pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container cover">
+    <div>
+      <h1>Nuestra Portada</h1>
+      <div class="pill">Sabor auténtico • Producción segura • Entrega puntual</div>
+    </div>
+  </div>
+
+  <main class="container section">
+    <h2>¿Quiénes somos?</h2>
+    <p>Somos una tamalería familiar con enfoque en <strong>calidad consistente</strong> y <strong>servicio confiable</strong>. Atendemos pedidos al por mayor para empresas, hoteles y eventos, y al detal para familias y antojos diarios.</p>
+
+    <div class="grid grid-3" style="margin-top:1rem;">
+      <div class="card"><div class="card-body">
+        <div class="badge">Certificados</div>
+        BPM y manejo de alimentos. Proveedores confiables para eventos corporativos.
+      </div></div>
+      <div class="card"><div class="card-body">
+        <div class="badge">Producción</div>
+        Capacidad de +10.000 unidades/mes con cadena de frío y empaque al vacío.
+      </div></div>
+      <div class="card"><div class="card-body">
+        <div class="badge">Cobertura</div>
+        Bogotá y municipios aledaños. Envíos programados a nivel nacional.
+      </div></div>
+    </div>
+
+    <section class="section">
+      <h2>Portafolio</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1625512951839-875886182d7e?q=80&w=1400&auto=format&fit=crop" alt="Producción de tamales"/>
+          <div class="card-body">
+            Lotes para mayoristas, combos familiares y presentaciones individuales.
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517244683847-7456b63c5969?q=80&w=1400&auto=format&fit=crop" alt="Evento con catering"/>
+          <div class="card-body">
+            Catering para eventos corporativos, desayunos ejecutivos y ferias.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="note">© 2025 tamaleria P y F — Portada</p>
+    </div>
+  </footer>
+</body>
+</html>
